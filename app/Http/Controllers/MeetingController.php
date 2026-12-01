@@ -2,14 +2,14 @@
 
 namespace App\Http\Controllers;
 
-use Illuminate\Http\Request;
+use Illuminate\Support\Str;
 
 class MeetingController extends Controller
 {
     public function create()
     {
-        $roomname = 'LaravelVisio_' . Str::uuid();
-        return redirect()->route('meeting.show', ['room'=>$roomname]);
+        $roomName = 'LaravelVisio_' . Str::uuid();
+        return redirect()->route('meeting.show', ['room' => $roomName]);
     }
 
     public function show(string $room)

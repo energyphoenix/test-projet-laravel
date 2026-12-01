@@ -18,7 +18,7 @@
             parentNode: document.querySelector('#jitsi-container'),
             lang: 'fr',
             userInfo: {
-                displayName: 'Utilisateur Laravel'
+                displayName: 'Utilisateur'
             }
         };
         const api = new JitsiMeetExternalAPI(domain, options);
